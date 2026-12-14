@@ -17,7 +17,7 @@ Sleek, modern, and intentionally simple.
 
 ## 🟢 Current Live Site
 
-[Launch m0rph1n3-GCv1 →](https://cb109438yrxn91y238x012983yx.run.place/)
+[Launch m0rph1n3-GCv1 →](https://230ucn039cu93eceu293uec02.run.place/)
 
 ## Past / Dead Links
 
